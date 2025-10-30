@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>المنتجات - المتجر التجريبي</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body dir="rtl" class="light">
+  <header class="site-header">
+    <a href="index.html" class="logo">متجر <span class="accent">تجريبي</span></a>
+    <nav class="nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="cart.html" class="cart-link">السلة (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <input id="search" placeholder="ابحث عن منتج..." />
+      <select id="category-filter">
+        <option value="all">كل الفئات</option>
+      </select>
+      <select id="sort">
+        <option value="default">الترتيب الافتراضي</option>
+        <option value="price-asc">الأرخص أولاً</option>
+        <option value="price-desc">الأغلى أولاً</option>
+      </select>
+    </section>
+
+    <section id="products-grid" class="products-grid">
+      <!-- المنتجات تولد بواسطة JS -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year2"></span> المتجر التجريبي</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('year2').textContent = new Date().getFullYear();
+    initProductsPage();
+    updateCartCountUI();
+  </script>
+</body>
+</html>

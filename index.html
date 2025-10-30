@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>متجر تجريبي - الرئيسية</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa+Ink:wght@400;700&family=Cairo:wght@200..1000&family=Lemonada:wght@300..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body dir="rtl" class="light">
+  <header class="site-header">
+    <a href="index.html" class="logo">متجر <span class="accent">تجريبي</span></a>
+    <nav class="nav">
+      <a href="products.html">المنتجات</a>
+      <a href="cart.html" class="cart-link">السلة (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>أهلاً بك في المتجر التجريبي</h1>
+      <p>منتجات عامة، تصميم بسيط واحترافي — جرّبه الآن.</p>
+      <div class="hero-actions">
+        <a class="btn" href="products.html">تصفح المنتجات</a>
+      </div>
+    </section>
+
+    <section class="features">
+      <article>
+        <h3>تصفح سهل</h3>
+        <p>بحث، فلترة، وصف مفصّل للمنتج.</p>
+      </article>
+      <article>
+        <h3>سلة محفوظة</h3>
+        <p>السلة محفوظة محليًا في جهازك باستخدام localStorage.</p>
+      </article>
+      <article>
+        <h3>متجاوب</h3>
+        <p>تصميم يعمل على الموبايل، التابلت و الديسكتوب.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> المتجر التجريبي — جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    updateCartCountUI();
+  </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>تفاصيل المنتج</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body dir="rtl" class="light">
+  <header class="site-header">
+    <a href="index.html" class="logo">متجر <span class="accent">تجريبي</span></a>
+    <nav class="nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html">المنتجات</a>
+      <a href="cart.html" class="cart-link">السلة (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="product-detail" class="product-detail">
+      <!-- التفاصيل تولد بواسطة JS -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year3"></span> المتجر التجريبي</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('year3').textContent = new Date().getFullYear();
+    initProductDetailsPage();
+    updateCartCountUI();
+  </script>
+</body>
+</html>

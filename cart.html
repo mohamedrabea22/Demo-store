@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>السلة - المتجر التجريبي</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body dir="rtl" class="light">
+  <header class="site-header">
+    <a href="index.html" class="logo">متجر <span class="accent">تجريبي</span></a>
+    <nav class="nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html">المنتجات</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>سلة مشترياتك</h2>
+    <section id="cart-items" class="cart-items">
+      <!-- تولد بواسطة JS -->
+    </section>
+
+    <aside class="cart-summary">
+      <h3>الملخص</h3>
+      <p>المجموع: <strong id="cart-total">0.00</strong> ج.م</p>
+      <button id="checkout-btn" class="btn">المتابعة للدفع (تجريبي)</button>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year4"></span> المتجر التجريبي</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('year4').textContent = new Date().getFullYear();
+    initCartPage();
+    updateCartCountUI();
+  </script>
+</body>
+</html>
